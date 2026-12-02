@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Adonias Barbearia em Teresina - PI. Corte, barba e cuidados com hora marcada. Agende seu horário online.">
+<title>Adonias Barbearia</title>
+<link rel="icon" type="image/png" href="logo.png">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3f5fa;--sf:#fff;--tx:#0a0f1e;--mu:#586177;--ln:#d9dfec;--bl:#1d4ed8;--b2:#2f6bff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#060912;--sf:#0d1424;--tx:#eef2f9;--mu:#97a3ba;--ln:#1c2740;--bl:#2f6bff;--b2:#6ea0ff}}
+:root[data-theme=dark]{--bg:#060912;--sf:#0d1424;--tx:#eef2f9;--mu:#97a3ba;--ln:#1c2740;--bl:#2f6bff;--b2:#6ea0ff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
+*,::before,::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#05070f;z-index:10}
+a{color:inherit}
+h1,h2,h3{margin:0;font-style:italic;font-weight:800;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(1.7rem,5vw,2.3rem);margin-bottom:1.2rem}
+.rb{background:#1d4ed8;color:#fff;font-size:.8rem;padding:.4rem 1rem;text-align:center}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:1rem;padding:.55rem 1rem;background:#05070f;color:#fff}
+.br{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:800;font-style:italic;margin-right:auto}
+.br img{border-radius:50%}
+.hd nav{display:none;gap:1.2rem}.hd nav a{text-decoration:none;color:#cbd5e6;font-size:.95rem}
+@media(min-width:720px){.hd nav{display:flex}}
+.pole{height:6px;background:repeating-linear-gradient(135deg,#1d4ed8 0 10px,#fff 10px 20px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 1.25rem;border:0;border-radius:12px;font:700 1rem system-ui,sans-serif;cursor:pointer;text-decoration:none;color:inherit;background:none}
+.btn.sm{min-height:40px;padding:0 1rem}
+.p{background:linear-gradient(180deg,#3d7cff,#1740c8);color:#fff;box-shadow:0 6px 22px #1d4ed87a}
+.g{border:1.5px solid currentColor}
+.hero{background:radial-gradient(70% 90% at 85% 0,#1d4ed866,transparent 70%),#05070f;color:#fff}
+.in{max-width:960px;margin:0 auto;padding:2rem 1.1rem 2.5rem;display:grid;gap:1.4rem}
+.tt{display:flex;align-items:center;gap:1rem}
+.tt .lema{margin:.5rem 0 0}
+.lg{flex:none;width:88px;height:88px;border-radius:50%;box-shadow:0 0 0 3px #2f6bff88,0 0 28px #1d4ed8}
+@media(min-width:760px){.in{padding:3rem 1.1rem}.lg{width:112px;height:112px}}
+.mt{background:linear-gradient(180deg,#fff 15%,#8f9db8 55%,#e9eef8 92%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.1em}
+.hero h1{font-size:clamp(2rem,8.5vw,4rem)}
+.lema{font-size:1.25rem;font-style:italic;color:#9cc0ff;margin:.9rem 0 1.4rem}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.fact{margin:0;color:#aab6cc;font-size:.95rem}
+.bn{width:100%;height:auto;display:block;border-radius:16px;border:1px solid #3b82f666;box-shadow:0 12px 60px #1d4ed87a}
+main{max-width:960px;margin:0 auto}
+.sec{padding:2.8rem 1.1rem}
+.wrap{max-width:640px;margin:0 auto;padding:2rem 1.1rem 3rem}
+.mu{color:var(--mu)}
+.sv{display:flex;align-items:center;gap:1rem;padding:.9rem .2rem;border-bottom:1px solid var(--ln);text-decoration:none}
+.sv span{flex:1}.sv b{display:block}.sv small{color:var(--mu)}
+.sv .pr{flex:none}
+.pr{font-weight:800;color:var(--bl);white-space:nowrap}
+.rv{border-left:3px solid var(--bl);padding-left:1rem;margin:0 0 1.3rem}
+.st{color:var(--b2);letter-spacing:.1em}
+.ct{display:grid;gap:1.4rem}
+@media(min-width:720px){.ct{grid-template-columns:repeat(3,1fr)}}
+.ct h3{font-size:1.05rem;margin-bottom:.4rem}
+.ft{background:#05070f;color:#97a3ba;text-align:center;padding:1.6rem 1rem;font-size:.9rem}
+label,.lb{display:block;margin:.9rem 0 .3rem;font-weight:600;font-size:.92rem}
+input,select,textarea{display:block;width:100%;min-height:46px;margin-top:.3rem;padding:.6rem .75rem;font:inherit;color:inherit;background:var(--sf);border:1.5px solid var(--ln);border-radius:10px}
+textarea{min-height:96px}
+.dts{display:flex;gap:.5rem;overflow-x:auto;padding:.3rem 0 .6rem}
+.dt{flex:none;width:56px;padding:.5rem 0;border:1.5px solid var(--ln);border-radius:12px;background:var(--sf);color:inherit;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center}
+.dt small{color:var(--mu)}
+.sls{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:.5rem}
+.sl{min-height:44px;border:1.5px solid var(--ln);border-radius:10px;background:var(--sf);color:inherit;font:inherit;font-weight:600;cursor:pointer}
+.on{background:var(--bl);border-color:var(--bl);color:#fff}.on small{color:#dbe6ff}
+:disabled{opacity:.4;cursor:not-allowed}
+.sl:disabled{text-decoration:line-through}
+.er{color:#d6334d;min-height:1.4em;margin:.8rem 0 0;font-weight:600}
+.bx{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:1rem;margin:1rem 0}
+.tabs{display:flex;gap:.4rem;overflow-x:auto;padding:.2rem 0 .8rem}
+.ch{flex:none;min-height:40px;padding:0 .9rem;border:1.5px solid var(--ln);border-radius:20px;background:var(--sf);color:inherit;font:600 .9rem system-ui,sans-serif;cursor:pointer}
+.bk{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:.9rem;margin:.7rem 0;display:grid;gap:.25rem}
+.bt{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.bd{font-size:.78rem;font-weight:700;padding:.1rem .6rem;border-radius:20px}
+.bd.pendente{background:#ffd25e;color:#3a2b00}.bd.confirmado{background:#cfe0ff;color:#0b2a77}.bd.concluido{background:#c9f2d6;color:#0a3a1c}.bd.cancelado{background:#fcd0d6;color:#5a0f1c}
+.ac{display:flex;gap:.5rem;margin-top:.5rem}
+.row{display:grid;grid-template-columns:1fr 100px 84px 44px;gap:.5rem;align-items:end;margin:.6rem 0}
+.row input{margin:0}
+@media(max-width:560px){.row{grid-template-columns:1fr 1fr 44px}.row input:first-child{grid-column:1/-1}}
+.x{min-height:46px;min-width:44px;border:1.5px solid var(--ln);border-radius:10px;background:var(--sf);color:inherit;font-size:1.3rem;cursor:pointer}
+.days{display:flex;flex-wrap:wrap;gap:.4rem .9rem;margin:.6rem 0}.days label{display:flex;align-items:center;gap:.3rem;margin:0}.days input{width:auto;min-height:0;margin:0}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:#05070f;color:#fff;padding:.7rem 1.1rem;border-radius:12px;opacity:0;pointer-events:none;transition:.2s;z-index:50}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+:focus-visible{outline:3px solid var(--b2);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module">
+// ============================================================
+// CONFIGURAÇÃO DO SUPABASE
+// Cole aqui a Project URL e a chave anon/publishable
+// (Supabase > Project Settings > API).
+// Deixe vazio para abrir em modo demonstração (dados só no navegador).
+// NUNCA use a chave service_role aqui.
+// ============================================================
+const SUPABASE_URL = "";
+const SUPABASE_ANON_KEY = "";
+
+const CONFIGURED = Boolean(SUPABASE_URL && SUPABASE_ANON_KEY);
+const createClient = CONFIGURED
+  ? (await import("https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm")).createClient
+  : null;
+
+// ---------------- Dados padrão (modo demonstração) ----------------
+// Dados padrão do site (serviços, horários, textos e avaliações de exemplo).
+const SV0=[["Corte masculino",35,30],["Degradê",40,40],["Corte na tesoura",45,45],["Barba",25,20],["Bigode",15,10],["Cabelo e barba",55,60],["Cabelo, barba e bigode",65,70],["Barba e bigode",35,30],["Cabelo e bigode",45,40],["Sobrancelha",15,15],["Botox capilar",80,60],["Química",90,90],["Coloração",70,60]];
+const D0=()=>({sv:SV0.map((s,i)=>({id:"s"+i,name:s[0],price:s[1],dur:s[2]})),cf:{phone:"(86) 9498-7703",addr:"Avenida São Raimundo, 1797, Cristo Rei, Teresina - PI",open:"09:00",close:"20:00",days:[1,2,3,4,5,6],about:"Na Adonias Barbearia você encontra corte, barba e cuidados com hora marcada, em um ambiente pensado para você sair com estilo, confiança e boa aparência."},bk:[],bl:[],rv:[{id:"r0",n:"Cliente (exemplo)",s:5,t:"Atendimento excelente e acabamento impecável."},{id:"r1",n:"Cliente (exemplo)",s:5,t:"Barba e degradê no capricho. Recomendo!"},{id:"r2",n:"Cliente (exemplo)",s:4,t:"Ambiente agradável e pontualidade no horário marcado."}]});
+
+// ---------------- Backend: modo demonstração (localStorage) ----------------
+const localStore=(()=>{
+// Modo demonstração: tudo fica no localStorage do aparelho.
+
+const mode = "local";
+const S = D0();
+
+const K = "ab_demo_v1";
+const uid = () => "x" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const load = () => {
+  try {
+    const x = JSON.parse(localStorage.getItem(K));
+    if (x && x.sv && x.cf && x.bk && x.bl && x.rv) return x;
+  } catch (e) {}
+  return null;
+};
+const save = () => {
+  try {
+    localStorage.setItem(K, JSON.stringify(S));
+  } catch (e) {}
+};
+
+async function init() {
+  const x = load();
+  if (x) Object.assign(S, x);
+  return { admin: false };
+}
+async function refreshPublic() {
+  const x = load();
+  if (x) Object.assign(S, x);
+}
+async function loadAdmin() {
+  await refreshPublic();
+}
+async function login(email, pw) {
+  const ok = String(email).trim().toLowerCase() === "admin@adonias.demo" && pw === "123456";
+  return ok ? { ok: true } : { ok: false, msg: "E-mail ou senha incorretos." };
+}
+async function logout() {}
+
+async function createBooking({ sv, d, t, n, p }) {
+  const b = { id: uid(), sv: sv.id, sn: sv.name, pr: sv.price, du: sv.dur, d, t, n, p, st: "pendente", at: Date.now() };
+  S.bk.push(b);
+  save();
+  return b;
+}
+async function setStatus(id, st) {
+  const b = S.bk.find((x) => x.id == id);
+  if (b) {
+    b.st = st;
+    save();
+  }
+}
+async function addService() {
+  S.sv.push({ id: uid(), name: "Novo serviço", price: 0, dur: 30 });
+  save();
+}
+async function patchService(id, patch) {
+  const s = S.sv.find((x) => x.id == id);
+  if (s) {
+    Object.assign(s, patch);
+    save();
+  }
+}
+async function removeService(id) {
+  S.sv = S.sv.filter((x) => x.id != id);
+  save();
+}
+async function saveConfig(patch) {
+  Object.assign(S.cf, patch);
+  save();
+}
+async function addBlock(d, a, b) {
+  S.bl.push({ id: uid(), d, a, b });
+  save();
+}
+async function removeBlock(id) {
+  S.bl = S.bl.filter((x) => x.id != id);
+  save();
+}
+async function addReview(n, s, t) {
+  S.rv.unshift({ id: uid(), n, s, t });
+  save();
+}
+async function removeReview(id) {
+  S.rv = S.rv.filter((x) => x.id != id);
+  save();
+}
+async function reset() {
+  try {
+    localStorage.removeItem(K);
+  } catch (e) {}
+  Object.assign(S, D0());
+}
+
+return {mode,S,init,refreshPublic,loadAdmin,login,logout,createBooking,setStatus,addService,patchService,removeService,saveConfig,addBlock,removeBlock,addReview,removeReview,reset};
+})();
+
+// ---------------- Backend: Supabase (compatível com supabase/schema.sql) ----------------
+const remoteStore=(()=>{
+// Backend de produção: Supabase (Postgres + Auth + RLS).
+// A chave usada aqui é a "anon/publishable" (pública por design).
+// Quem protege os dados são as políticas RLS em supabase/schema.sql.
+
+
+const configured = CONFIGURED;
+const mode = "supabase";
+
+const sb = CONFIGURED ? createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+
+// Mesmo formato de estado usado pelo site.
+const S = { sv: [], cf: { ...D0().cf }, bk: [], bl: [], rv: [] };
+
+let isAdmin = false;
+
+const must = ({ data, error }) => {
+  if (error) throw new Error(error.message);
+  return data;
+};
+
+// Linhas do banco -> objetos do site
+const mSv = (r) => ({ id: r.id, name: r.name, price: +r.price, dur: +r.duration });
+const mCf = (r) => ({ phone: r.phone, addr: r.address, open: r.open_time, close: r.close_time, days: r.days || [], about: r.about });
+const mBl = (r) => ({ id: r.id, d: r.block_date, a: r.start_time || "", b: r.end_time || "" });
+const mRv = (r) => ({ id: r.id, n: r.name, s: +r.stars, t: r.comment });
+const mBk = (r) => ({
+  id: r.id, sv: r.service_id, sn: r.service_name, pr: +r.price, du: +r.duration,
+  d: r.booking_date, t: r.booking_time, n: r.customer_name, p: r.customer_phone,
+  st: r.status, at: Date.parse(r.created_at),
+});
+
+async function loadContent() {
+  const [sv, cf, bl, rv] = await Promise.all([
+    sb.from("services").select("*").order("position").order("created_at"),
+    sb.from("settings").select("*").eq("id", 1).maybeSingle(),
+    sb.from("blocks").select("*").order("block_date").order("start_time"),
+    sb.from("reviews").select("*").order("created_at", { ascending: false }),
+  ]);
+  S.sv = must(sv).map(mSv);
+  const c = must(cf);
+  if (c) S.cf = mCf(c);
+  S.bl = must(bl).map(mBl);
+  S.rv = must(rv).map(mRv);
+}
+
+// Visitante: só enxerga horários ocupados (sem nome nem telefone de ninguém).
+async function loadBusy() {
+  const rows = must(await sb.rpc("busy_slots"));
+  S.bk = rows.map((r, i) => ({ id: "busy" + i, d: r.d, t: r.t, du: +r.du, st: "confirmado" }));
+}
+
+// Proprietário: todos os agendamentos.
+async function loadAdmin() {
+  const rows = must(await sb.from("bookings").select("*").order("booking_date").order("booking_time"));
+  S.bk = rows.map(mBk);
+  isAdmin = true;
+}
+
+async function init() {
+  await loadContent();
+  let admin = false;
+  try {
+    const {
+      data: { session },
+    } = await sb.auth.getSession();
+    if (session) {
+      const { data, error } = await sb.rpc("am_i_admin");
+      if (!error && data === true) {
+        await loadAdmin();
+        admin = true;
+      }
+    }
+  } catch (e) {
+    console.warn(e);
+  }
+  if (!admin) await loadBusy();
+  return { admin };
+}
+
+async function refreshPublic() {
+  if (isAdmin) await loadAdmin();
+  else await loadBusy();
+}
+
+async function login(email, pw) {
+  const { error } = await sb.auth.signInWithPassword({ email: String(email).trim(), password: pw });
+  if (error) return { ok: false, msg: "E-mail ou senha incorretos." };
+  const { data, error: e2 } = await sb.rpc("am_i_admin");
+  if (e2 || data !== true) {
+    await sb.auth.signOut();
+    return { ok: false, msg: "Esta conta não tem acesso de administrador." };
+  }
+  await loadAdmin();
+  return { ok: true };
+}
+
+async function logout() {
+  await sb.auth.signOut();
+  isAdmin = false;
+  await loadBusy();
+}
+
+// A regra de horário livre é validada de novo no servidor (função create_booking).
+async function createBooking({ sv, d, t, n, p }) {
+  const { data, error } = await sb.rpc("create_booking", {
+    p_service_id: sv.id,
+    p_date: d,
+    p_time: t,
+    p_name: n,
+    p_phone: p,
+  });
+  if (error) throw new Error(error.message);
+  const b = mBk(Array.isArray(data) ? data[0] : data);
+  S.bk.push(isAdmin ? b : { id: b.id, d: b.d, t: b.t, du: b.du, st: b.st });
+  return b;
+}
+
+async function setStatus(id, st) {
+  const rows = must(await sb.from("bookings").update({ status: st }).eq("id", id).select());
+  if (!rows.length) throw new Error("Sem permissão para alterar este agendamento.");
+  const b = S.bk.find((x) => x.id == id);
+  if (b) b.st = st;
+}
+
+async function addService() {
+  const row = must(
+    await sb.from("services").insert({ name: "Novo serviço", price: 0, duration: 30, position: S.sv.length }).select().single()
+  );
+  S.sv.push(mSv(row));
+}
+
+async function patchService(id, patch) {
+  const p = {};
+  if ("name" in patch) p.name = patch.name;
+  if ("price" in patch) p.price = patch.price;
+  if ("dur" in patch) p.duration = patch.dur;
+  const rows = must(await sb.from("services").update(p).eq("id", id).select());
+  if (!rows.length) throw new Error("Sem permissão para alterar o serviço.");
+  const s = S.sv.find((x) => x.id == id);
+  if (s) Object.assign(s, patch);
+}
+
+async function removeService(id) {
+  must(await sb.from("services").delete().eq("id", id));
+  S.sv = S.sv.filter((x) => x.id != id);
+}
+
+async function saveConfig(patch) {
+  const cf = { ...S.cf, ...patch };
+  const rows = must(
+    await sb
+      .from("settings")
+      .upsert({ id: 1, phone: cf.phone, address: cf.addr, open_time: cf.open, close_time: cf.close, days: cf.days, about: cf.about })
+      .select()
+  );
+  if (!rows.length) throw new Error("Sem permissão para salvar.");
+  S.cf = cf;
+}
+
+async function addBlock(d, a, b) {
+  const row = must(
+    await sb.from("blocks").insert({ block_date: d, start_time: a || null, end_time: b || null }).select().single()
+  );
+  S.bl.push(mBl(row));
+}
+
+async function removeBlock(id) {
+  must(await sb.from("blocks").delete().eq("id", id));
+  S.bl = S.bl.filter((x) => x.id != id);
+}
+
+async function addReview(n, s, t) {
+  const row = must(await sb.from("reviews").insert({ name: n, stars: s, comment: t }).select().single());
+  S.rv.unshift(mRv(row));
+}
+
+async function removeReview(id) {
+  must(await sb.from("reviews").delete().eq("id", id));
+  S.rv = S.rv.filter((x) => x.id != id);
+}
+
+return {configured,mode,S,loadAdmin,init,refreshPublic,login,logout,createBooking,setStatus,addService,patchService,removeService,saveConfig,addBlock,removeBlock,addReview,removeReview};
+})();
+
+const store = CONFIGURED ? remoteStore : localStore;
+
+// ---------------- Site ----------------
+
+const LOGO = "logo.png", BANNER = "banner.webp";
+const DOW=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"];
+const STL={pendente:"Pendentes",confirmado:"Confirmados",concluido:"Concluídos",cancelado:"Cancelados"};
+const STS={pendente:"Pendente",confirmado:"Confirmado",concluido:"Concluído",cancelado:"Cancelado"};
+const ST=Object.keys(STL);
+const $=n=>"R$ "+(+n||0).toFixed(2).replace(".",",");
+const E=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const g=id=>document.getElementById(id);
+const p2=n=>String(n).padStart(2,"0");
+const iso=d=>d.getFullYear()+"-"+p2(d.getMonth()+1)+"-"+p2(d.getDate());
+const m2t=m=>p2(Math.floor(m/60))+":"+p2(m%60);
+const t2m=t=>{const p=String(t||"").split(":");return(+p[0]||0)*60+(+p[1]||0)};
+const br=d=>d.slice(8)+"/"+d.slice(5,7);
+const dw=d=>new Date(d+"T12:00:00").getDay();
+const S=store.S;
+const U={v:"s",sv:"",d:"",t:"",n:"",p:"",er:"",done:null,adm:false,tab:"ag",fl:"pendente",rz:0,busy:0};
+let tt;const toast=m=>{const t=g("toast");t.textContent=m;t.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("show"),2200)};
+const wa=m=>"https://wa.me/"+S.cf.phone.replace(/\D/g,"").replace(/^(?!55)/,"55")+(m?"?text="+encodeURIComponent(m):"");
+const days=()=>{const o=[],t=new Date();for(let i=0;i<14;i++)o.push(iso(new Date(t.getFullYear(),t.getMonth(),t.getDate()+i)));return o};
+const isOpen=d=>S.cf.days.includes(dw(d))&&!S.bl.some(b=>b.d==d&&!b.a);
+const slots=(sv,d)=>{const c=S.cf,o=t2m(c.open),e=t2m(c.close),n=new Date(),nm=n.getHours()*60+n.getMinutes(),td=d==iso(n);
+const busy=S.bk.filter(b=>b.d==d&&b.st!="cancelado").map(b=>[t2m(b.t),t2m(b.t)+b.du]);
+S.bl.filter(b=>b.d==d).forEach(b=>busy.push(b.a?[t2m(b.a),b.b?t2m(b.b):e]:[0,1440]));
+const r=[];for(let t=o;t+sv.dur<=e;t+=30)r.push({t:m2t(t),ok:!(td&&t<=nm)&&!busy.some(x=>t<x[1]&&t+sv.dur>x[0])});return r};
+const cnt=s=>S.bk.filter(b=>b.st==s).length;
+
+const hd=()=>`<header class="hd"><a class="br" href="#inicio"><img src="${LOGO}" alt="" width="44" height="44"><span>Adonias Barbearia</span></a><nav><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a></nav><a class="btn p sm" href="#agendar">Agendar</a></header><div class="pole"></div>`;
+const ft=()=>`<footer class="ft">Adonias Barbearia · ${E(S.cf.addr)}<br><a href="#admin">Área do proprietário</a></footer>`;
+
+const vS=()=>{const c=S.cf;return `<div class="hero" id="inicio"><div class="in"><div class="tt"><img class="lg" src="${LOGO}" alt="Logo da Adonias Barbearia" width="112" height="112"><div><h1 class="mt">Adonias Barbearia</h1><p class="lema">Estilo, Confiança e Boa Aparência!</p></div></div><div class="cta"><a class="btn p" href="#agendar">Agendar horário</a><a class="btn g" href="${wa()}" target="_blank" rel="noopener">WhatsApp</a></div><img class="bn" src="${BANNER}" alt="Banner da Adonias Barbearia"><p class="fact">${E(c.open)} às ${E(c.close)} · ${E(c.phone)}<br>${E(c.addr)}</p></div></div>
+<main><section class="sec" id="sobre"><h2>Sobre a barbearia</h2><p>${E(c.about)}</p></section>
+<section class="sec" id="servicos"><h2>Serviços e preços</h2>${S.sv.map(s=>`<a class="sv" href="#agendar" data-pre="${s.id}"><span><b>${E(s.name)}</b><small>${s.dur} min</small></span><span class="pr">${$(s.price)}</span></a>`).join("")}</section>
+<section class="sec" id="avaliacoes"><h2>O que dizem os clientes</h2>${S.rv.length?S.rv.map(r=>`<blockquote class="rv"><div class="st" role="img" aria-label="${r.s} de 5 estrelas">${"★".repeat(r.s)}${"☆".repeat(5-r.s)}</div><p style="margin:.2rem 0">${E(r.t)}</p><small class="mu">${E(r.n)}</small></blockquote>`).join(""):`<p class="mu">Ainda não há avaliações.</p>`}</section>
+<section class="sec" id="contato"><h2>Contato e localização</h2><div class="ct"><div><h3>Endereço</h3><p>${E(c.addr)}</p><a class="btn g sm" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(c.addr)}" target="_blank" rel="noopener">Ver no mapa</a></div><div><h3>Horário</h3><p>${E(c.open)} às ${E(c.close)}<br><span class="mu">${c.days.map(i=>DOW[i]).join(", ")}</span></p></div><div><h3>Telefone e WhatsApp</h3><p>${E(c.phone)}</p><a class="btn p sm" href="${wa()}" target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div></section></main>`};
+
+const vB=()=>{
+if(!S.sv.length)return `<div class="wrap"><h2>Agendar horário</h2><p>Nenhum serviço disponível no momento.</p></div>`;
+if(U.done){const b=U.done,m=`Olá! Agendei pelo site: ${b.sn}, dia ${br(b.d)} às ${b.t}. Nome: ${b.n}.`;
+return `<div class="wrap"><h2>Pedido enviado!</h2><div class="bx"><b>${E(b.sn)}</b><br>${br(b.d)} (${DOW[dw(b.d)]}) às ${b.t} · ${b.du} min · ${$(b.pr)}<br>${E(b.n)} · ${E(b.p)}</div><p>O horário ficou reservado para você e aguarda a confirmação da barbearia.</p><div class="cta"><a class="btn p" href="${wa(m)}" target="_blank" rel="noopener">Avisar no WhatsApp</a><a class="btn g" href="#inicio">Voltar ao início</a></div></div>`}
+U.sv=(S.sv.find(x=>x.id==U.sv)||S.sv[0]).id;const sv=S.sv.find(x=>x.id==U.sv),sl=U.d?slots(sv,U.d):[];
+return `<div class="wrap"><h2>Agendar horário</h2>
+<label>Serviço<select data-f="bsv">${S.sv.map(s=>`<option value="${s.id}"${s.id==U.sv?" selected":""}>${E(s.name)} — ${$(s.price)} (${s.dur} min)</option>`).join("")}</select></label>
+<div class="lb">Data</div><div class="dts">${days().map(d=>`<button class="dt${U.d==d?" on":""}" data-a="d" data-v="${d}"${isOpen(d)?"":" disabled"}><small>${DOW[dw(d)]}</small><b>${d.slice(8)}</b></button>`).join("")}</div>
+<div class="lb">Horário</div>${!U.d?`<p class="mu">Escolha uma data para ver os horários livres.</p>`:sl.some(s=>s.ok)?`<div class="sls">${sl.map(s=>`<button class="sl${U.t==s.t?" on":""}" data-a="t" data-v="${s.t}"${s.ok?"":" disabled"}>${s.t}</button>`).join("")}</div>`:`<p class="mu">Sem horários livres nesse dia. Escolha outra data.</p>`}
+<label>Seu nome<input data-f="bn" value="${E(U.n)}" autocomplete="name"></label>
+<label>Telefone com DDD<input data-f="bp" value="${E(U.p)}" type="tel" autocomplete="tel" placeholder="(86) 99999-9999"></label>
+<p class="er" role="alert">${E(U.er)}</p><button class="btn p" data-a="ok">Confirmar agendamento</button></div>`};
+
+const vL=()=>{const demo=store.mode=="local";return `<div class="wrap"><h2>Área do proprietário</h2>${demo?`<p class="mu">Modo demonstração: este login serve só para testar. O acesso real, com e-mail e senha de cada administrador, será ligado ao Supabase na próxima etapa.</p>`:`<p class="mu">Acesso restrito ao proprietário. Entre com seu e-mail e senha.</p>`}<label>E-mail<input id="le" type="email" autocomplete="username" value="${demo?"admin@adonias.demo":""}"></label><label>Senha<input id="lp" type="password" autocomplete="current-password"></label><p class="er" role="alert">${E(U.er)}</p><button class="btn p" data-a="login">Entrar</button>${demo?`<p class="mu">Para testar: senha 123456</p>`:""}</div>`};
+const bt=(id,st,t,c)=>`<button class="btn sm ${c}" data-a="st" data-id="${id}" data-v="${st}">${t}</button>`;
+const tAg=()=>{const n=cnt("pendente"),L=S.bk.filter(b=>b.st==U.fl).sort((a,b)=>(a.d+a.t).localeCompare(b.d+b.t));
+return `${n?`<p class="bx"><b>${n} ${n>1?"novos agendamentos aguardam":"novo agendamento aguarda"} confirmação.</b></p>`:""}<div class="tabs">${ST.map(s=>`<button class="ch${U.fl==s?" on":""}" data-a="fl" data-v="${s}">${STL[s]} (${cnt(s)})</button>`).join("")}</div>${L.length?L.map(b=>`<div class="bk"><div class="bt"><b>${br(b.d)} ${DOW[dw(b.d)]} · ${b.t}</b><span class="bd ${b.st}">${STS[b.st]}</span></div><div>${E(b.n)} · <a href="tel:${E(b.p)}">${E(b.p)}</a></div><div class="mu">${E(b.sn)} · ${$(b.pr)} · ${b.du} min</div><div class="ac">${b.st=="pendente"?bt(b.id,"confirmado","Confirmar","p"):""}${b.st=="confirmado"?bt(b.id,"concluido","Concluir","p"):""}${b.st=="pendente"||b.st=="confirmado"?bt(b.id,"cancelado","Cancelar","g"):""}</div></div>`).join(""):`<p class="mu">Nenhum agendamento aqui.</p>`}<p class="mu">Aviso no celular quando chega um agendamento: ainda não configurado.</p>`};
+const tSv=()=>`<p class="mu">Em cada linha: nome, preço em R$ e duração em minutos. As mudanças salvam sozinhas.</p>${S.sv.map(s=>`<div class="row"><input data-f="svn" data-id="${s.id}" value="${E(s.name)}" aria-label="Nome do serviço" placeholder="Nome"><input data-f="svp" data-id="${s.id}" type="number" min="0" step="0.01" value="${s.price}" aria-label="Preço em reais" placeholder="R$"><input data-f="svd" data-id="${s.id}" type="number" min="5" step="5" value="${s.dur}" aria-label="Duração em minutos" placeholder="Min"><button class="x" data-a="svx" data-id="${s.id}" aria-label="Remover ${E(s.name)}">×</button></div>`).join("")}<button class="btn p" data-a="sva">Adicionar serviço</button>`;
+const tHr=()=>{const c=S.cf;return `<div class="row" style="grid-template-columns:1fr 1fr"><label>Abre<input type="time" data-f="op" value="${E(c.open)}"></label><label>Fecha<input type="time" data-f="cl" value="${E(c.close)}"></label></div><div class="lb">Dias de funcionamento</div><div class="days">${DOW.map((d,i)=>`<label><input type="checkbox" data-f="dy" value="${i}"${c.days.includes(i)?" checked":""}>${d}</label>`).join("")}</div><h3 style="margin-top:1.6rem">Bloquear dia ou horário</h3><label>Data<input type="date" id="bd"></label><div class="row" style="grid-template-columns:1fr 1fr"><label>Das<input type="time" id="ba"></label><label>Até<input type="time" id="bb"></label></div><p class="mu">Deixe as horas vazias para bloquear o dia todo.</p><button class="btn p" data-a="blk">Bloquear</button>${S.bl.map(b=>`<div class="bk"><div class="bt"><b>${br(b.d)} · ${b.a?b.a+" às "+(b.b||c.close):"dia todo"}</b><button class="x" data-a="blx" data-id="${b.id}" aria-label="Remover bloqueio">×</button></div></div>`).join("")}`};
+const tAv=()=>`<div class="bx"><label>Nome<input id="rn"></label><label>Nota<select id="rs">${[5,4,3,2,1].map(n=>`<option>${n}</option>`).join("")}</select></label><label>Comentário<textarea id="rt"></textarea></label><button class="btn p" style="margin-top:.9rem" data-a="rva">Adicionar avaliação</button></div>${S.rv.map(r=>`<div class="bk"><div class="bt"><b>${E(r.n)} <span class="st">${"★".repeat(r.s)}</span></b><button class="x" data-a="rvx" data-id="${r.id}" aria-label="Remover avaliação">×</button></div><div>${E(r.t)}</div></div>`).join("")}`;
+const tSi=()=>{const c=S.cf,demo=store.mode=="local";return `<label>Telefone / WhatsApp<input data-f="ph" value="${E(c.phone)}" type="tel"></label><label>Endereço<input data-f="ad" value="${E(c.addr)}"></label><label>Apresentação<textarea data-f="ab">${E(c.about)}</textarea></label><p class="mu">${demo?"Ainda não incluídos nesta prévia: fotos da galeria, segundo administrador e aviso no celular.":"Ainda não incluídos: fotos da galeria e aviso no celular."}</p><div class="cta">${demo?`<button class="btn g" data-a="rz">Zerar dados de teste</button>`:""}<button class="btn g" data-a="out">Sair</button></div>`};
+const vA=()=>{if(!U.adm)return vL();const T=[["ag","Agendamentos"],["sv","Serviços"],["hr","Horários"],["av","Avaliações"],["si","Site"]],V={ag:tAg,sv:tSv,hr:tHr,av:tAv,si:tSi};
+return `<div class="wrap"><h2>Painel</h2><div class="tabs">${T.map(t=>`<button class="ch${U.tab==t[0]?" on":""}" data-a="tab" data-v="${t[0]}">${t[1]}</button>`).join("")}</div>${V[U.tab]()}</div>`};
+
+const render=()=>{const y=scrollY;g("app").innerHTML=`${store.mode=="local"?`<div class="rb">Modo demonstração: os dados de teste ficam salvos só neste aparelho. Preços e avaliações são exemplos.</div>`:""}${hd()}${U.v=="a"?vA():U.v=="b"?vB():vS()}${ft()}`;scrollTo(0,y)};
+const route=()=>{const h=location.hash.slice(1),p=U.v;U.v=h=="agendar"?"b":h=="admin"?"a":"s";if(U.v=="b"&&p!="b"){U.done=null;U.d="";U.t=""}U.er="";render();const el=U.v=="s"&&h?g(h):null;if(el)el.scrollIntoView();else scrollTo(0,0)};
+
+const fail=(e,m)=>{console.error(e);toast(m||"Não foi possível concluir. Tente de novo.")};
+const bkErr=e=>{const m=String(e&&e.message||"");
+if(/slot_taken|slot_past/.test(m))return "Esse horário acabou de ser ocupado. Escolha outro.";
+if(/invalid_name/.test(m))return "Informe seu nome.";
+if(/invalid_phone/.test(m))return "Informe seu telefone com DDD.";
+if(/too_many/.test(m))return "Você já tem agendamentos em aberto. Fale com a barbearia pelo WhatsApp.";
+if(/closed|invalid_date|invalid_time|blocked/.test(m))return "Esse horário não está disponível. Escolha outro.";
+return "Não foi possível agendar agora. Tente de novo em instantes."};
+
+const A={
+d(a){U.d=a.v;U.t="";U.er="";render()},
+t(a){U.t=a.v;U.er="";render()},
+async ok(){const sv=S.sv.find(x=>x.id==U.sv),n=U.n.trim(),p=U.p.replace(/\D/g,"");
+if(U.busy)return;
+if(!U.d||!U.t)U.er="Escolha a data e o horário.";else if(n.length<2)U.er="Informe seu nome.";else if(p.length<10)U.er="Informe seu telefone com DDD.";
+else{U.busy=1;try{await store.refreshPublic();
+if(!slots(sv,U.d).some(s=>s.t==U.t&&s.ok)){U.er="Esse horário acabou de ser ocupado. Escolha outro.";U.t=""}
+else{const b=await store.createBooking({sv,d:U.d,t:U.t,n,p:U.p.trim()});U.done=b;U.n=U.p="";U.er=""}}
+catch(e){console.error(e);U.er=bkErr(e);if(/slot_taken|slot_past/.test(String(e&&e.message)))U.t=""}
+finally{U.busy=0}}
+render()},
+async login(){const r=await store.login(g("le").value,g("lp").value);U.adm=r.ok;U.er=r.ok?"":r.msg;render()},
+async out(){await store.logout();U.adm=false;U.tab="ag";location.hash="inicio"},
+async tab(a){U.tab=a.v;if(a.v=="ag"&&store.mode=="supabase"){try{await store.loadAdmin()}catch(e){console.error(e)}}render()},
+fl(a){U.fl=a.v;render()},
+async st(a){await store.setStatus(a.id,a.v);render();toast("Atualizado")},
+async svx(a){await store.removeService(a.id);render()},
+async sva(){await store.addService();render()},
+async blk(){const d=g("bd").value,a=g("ba").value,b=g("bb").value;if(!d)return toast("Escolha a data");await store.addBlock(d,a,b);render()},
+async blx(a){await store.removeBlock(a.id);render()},
+async rva(){const n=g("rn").value.trim(),t=g("rt").value.trim(),s=Math.min(5,Math.max(1,+g("rs").value||5));if(!n||!t)return toast("Preencha nome e comentário");await store.addReview(n,s,t);render()},
+async rvx(a){await store.removeReview(a.id);render()},
+async rz(){if(store.mode!="local")return;if(!U.rz){U.rz=1;setTimeout(()=>U.rz=0,4000);return toast("Toque de novo para zerar tudo")}U.rz=0;await store.reset();render();toast("Dados de teste zerados")}
+};
+addEventListener("click",e=>{const p=e.target.closest("[data-pre]");if(p)U.sv=p.dataset.pre;const a=e.target.closest("[data-a]");if(a&&A[a.dataset.a])Promise.resolve(A[a.dataset.a](a.dataset)).catch(err=>fail(err))});
+addEventListener("input",e=>{const f=e.target.dataset&&e.target.dataset.f;if(f=="bn")U.n=e.target.value;else if(f=="bp")U.p=e.target.value});
+addEventListener("change",async e=>{const t=e.target,f=t.dataset&&t.dataset.f,s=S.sv.find(x=>x.id==t.dataset.id);if(!f)return;
+if(f=="bsv"){U.sv=t.value;U.t="";return render()}
+try{
+if(f=="svn"&&s)await store.patchService(s.id,{name:t.value.trim()||s.name});else if(f=="svp"&&s)await store.patchService(s.id,{price:Math.max(0,+t.value||0)});else if(f=="svd"&&s)await store.patchService(s.id,{dur:Math.max(5,+t.value||5)});
+else if(f=="ph")await store.saveConfig({phone:t.value.trim()});else if(f=="ad")await store.saveConfig({addr:t.value.trim()});else if(f=="ab")await store.saveConfig({about:t.value.trim()});
+else if(f=="op")await store.saveConfig({open:t.value||S.cf.open});else if(f=="cl")await store.saveConfig({close:t.value||S.cf.close});
+else if(f=="dy")await store.saveConfig({days:[...document.querySelectorAll("[data-f=dy]:checked")].map(x=>+x.value)});else return;
+toast("Salvo")}catch(err){fail(err,"Não foi possível salvar. Tente de novo.");render()}});
+addEventListener("keydown",e=>{if(e.key=="Enter"&&e.target.id=="lp")A.login()});
+addEventListener("hashchange",route);
+
+// Atualiza a lista de agendamentos do painel a cada minuto (só na aba Agendamentos).
+if(store.mode=="supabase")setInterval(async()=>{if(U.adm&&U.v=="a"&&U.tab=="ag"&&!document.hidden){try{await store.loadAdmin();render()}catch(e){}}},60000);
+
+(async()=>{
+try{const r=await store.init();U.adm=r.admin}
+catch(e){console.error(e);g("app").innerHTML=`<div class="wrap"><h2>Não foi possível carregar</h2><p class="mu">Verifique sua conexão e tente de novo.</p><button class="btn p" onclick="location.reload()">Tentar novamente</button></div>`;return}
+route();
+})();
+
+</script>
+</body>
+</html>
